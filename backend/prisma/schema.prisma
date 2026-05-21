@@ -64,7 +64,7 @@ model PullRequest {
 }
 
 model Analysis {
-  id              String         @id @default(cuid())
+  id              String         @id @default(uuid())
   taskId          String
   pullRequestId   String
   confidenceScore Float // 0.0 a 1.0
