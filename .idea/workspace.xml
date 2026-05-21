@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f39dc596-e3be-4069-8b92-d0266c56ef78" name="Changes" comment="" />
+    <list default="true" id="f39dc596-e3be-4069-8b92-d0266c56ef78" name="Changes" comment="add http requests and add service layer">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bun.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/prisma/schema.prisma" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/http/index.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/http/interface.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/modules/Issues/model.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/modules/Issues/service.ts" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,7 +22,7 @@
   <component name="CopilotChats">
     <option name="panelChat">
       <chat>
-        <option name="activeSessionId" value="e3fcdfdb-9ab9-4920-a5f8-2255d0c73efa" />
+        <option name="activeSessionId" value="2f0202e8-c413-447b-a1f0-c886c8048568" />
         <option name="sessions">
           <session>
             <option name="chatType" value="PANEL" />
@@ -21,12 +30,20 @@
             <option name="modeId" value="Agent" />
             <option name="modelType" value="builtin_family" />
             <option name="modelValue" value="auto" />
-            <option name="status" value="WaitingForResponse" />
+            <option name="status" value="Stopped" />
             <option name="targetType" value="LOCAL" />
           </session>
           <session>
             <option name="chatType" value="PANEL" />
             <option name="id" value="e3fcdfdb-9ab9-4920-a5f8-2255d0c73efa" />
+            <option name="modeId" value="Ask" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="2f0202e8-c413-447b-a1f0-c886c8048568" />
             <option name="modeId" value="Ask" />
             <option name="modelType" value="builtin_family" />
             <option name="modelValue" value="auto" />
@@ -45,6 +62,7 @@
   <component name="CopilotUserSelectedModel">
     <selectedModels>
       <entry key="agent-panel" value="Auto" />
+      <entry key="inline" value="Auto" />
       <entry key="chat-panel" value="Auto" />
     </selectedModels>
   </component>
@@ -56,26 +74,38 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/backend" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "carlosEA28"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;carlosEA28&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/carlosEA28/demands_cli.git",
-    "accountId": "26cdb9d1-29c4-4622-aa1f-e98c3d8c4a11"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/carlosEA28/demandas_cli.git&quot;,
+    &quot;accountId&quot;: &quot;26cdb9d1-29c4-4622-aa1f-e98c3d8c4a11&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3Dy5wSSd7To2Eei5ntZpHCXIc7q" />
   <component name="ProjectSessionTemplates">
+    <option name="inlineTemplate">
+      <template>
+        <option name="modeId" value="InlineAgent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="LOCAL" />
+      </template>
+    </option>
     <option name="panelTemplate">
       <template>
         <option name="modeId" value="Ask" />
@@ -98,6 +128,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
@@ -138,12 +169,38 @@
       <option name="presentableId" value="Default" />
       <updated>1779241706919</updated>
       <workItem from="1779241707940" duration="98000" />
-      <workItem from="1779278186648" duration="3251000" />
+      <workItem from="1779278186648" duration="27652000" />
+      <workItem from="1779364027626" duration="4957000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="f9f91a14-65fe-43a0-a280-38316b57118a" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+        <entry key="f9f91a14-65fe-43a0-a280-38316b57118a">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add http requests and add service layer" />
+    <option name="LAST_COMMIT_MESSAGE" value="add http requests and add service layer" />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>
